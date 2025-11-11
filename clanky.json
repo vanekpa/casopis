@@ -1,0 +1,44 @@
+{
+  "casopis": "PES",
+  "vydani": "listopad 2025",
+  "obsah": {
+    "clanky": [
+      {
+        "nazev": "Školní televize zahájila natáčení",
+        "autor": "Tereza V.",
+        "rubrika": "Zprávy ze školy",
+        "text": "Naše školní televize odstartovala první reportáž o projektovém dni. Žáci si sami rozdělili role a natáčeli celý den – od rozhovorů až po střih. První díl uvidíte už příští týden na školním YouTube kanálu."
+      },
+      {
+        "nazev": "Rozhovor s kuchařem školní jídelny",
+        "autor": "Páťa S.",
+        "rubrika": "Rozhovory",
+        "text": "Pan kuchař nám prozradil, že jeho nejoblíbenější jídlo jsou boloňské špagety. Prozradil také, že největší výzvou je připravit jídlo, které chutná všem. V článku najdete i jeho recept na domácí rajčatovou omáčku."
+      },
+      {
+        "nazev": "Dodgeballová akademie slaví úspěchy",
+        "autor": "Adélka M.",
+        "rubrika": "Sport",
+        "text": "Tým Pilsen Beasts vybojoval zlatou medaili v české lize juniorů! Hráči trénují třikrát týdně a připravují se na mezinárodní zápasy. Členové akademie si pochvalují přátelskou atmosféru a férového trenéra."
+      },
+      {
+        "nazev": "Umělá inteligence ve škole",
+        "autor": "Marcelka K.",
+        "rubrika": "Technologie",
+        "text": "Na hodinách informatiky se žáci učí využívat umělou inteligenci při tvorbě textů a obrázků. Pomocí nástroje Canva vytvářejí školní plakáty a učí se kriticky hodnotit informace získané online."
+      }
+    ],
+    "reklama": [
+      {
+        "nazev": "Reklama na školní bufet",
+        "text": "🍎 Nové čerstvé sendviče každý den! Vyzkoušej ovocné smoothie a získej razítko do věrnostní kartičky. 10 razítek = 1 nápoj zdarma.",
+        "kontakt": "bufet@zs16.plzen-edu.cz"
+      },
+      {
+        "nazev": "Sportovní vybavení od SportMax",
+        "text": "Sleva 15 % pro všechny žáky na sportovní obuv a dresy! Stačí ukázat žákovskou průkazku. Nabídka platí do konce prosince.",
+        "kontakt": "www.sportmax.cz"
+      }
+    ]
+  }
+}
